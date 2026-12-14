@@ -41,6 +41,9 @@ The Marco icon is the exported “m — Square” SVG from
 commit `e0824e619adc20d76c624d2a8cd0a96fb15fcc32`. The site and social-card generator share
 `public/logos/marco.svg`.
 
+Riftline's gold icon in `public/logos/riftline.svg` is copied from `https://riftline.gg/icon.svg`.
+Its portfolio link uses `/riftline`, with the destination managed in `src/content/links.ts`.
+
 ## SEO and link previews
 
 Titles, descriptions, Open Graph/Twitter tags, and JSON-LD live in `src/lib/seo.ts`, with the copy
@@ -55,7 +58,7 @@ pnpm social-card
 
 Change external destinations only in `src/content/links.ts`. All project and social links on
 the page use local redirects: `/github`, `/x`, `/discord`, `/modrinth`, `/marco`, `/kiln`,
-`/kiln-source`, and `/projects` (the GitHub repositories tab).
+`/kiln-source`, `/riftline`, and `/projects` (the GitHub repositories tab).
 
 Redirects return `302` with `Cache-Control: no-store` so destination updates take effect
 without a cached permanent redirect. Unknown paths still return 404. Visible project domains
