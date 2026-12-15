@@ -591,6 +591,66 @@ body::before {
   }
 }
 
+/* Make room for the full project list on compact laptops and phones. */
+@media (min-width: 901px) and (max-width: 1100px) {
+  :root {
+    --rail: 48px;
+    --bus: 14px;
+    --gap: 16px;
+  }
+
+  .page {
+    padding-left: 32px;
+    padding-right: 32px;
+    gap: 32px;
+  }
+
+  .project-text strong {
+    font-size: 1.0625rem;
+  }
+
+  .project-description {
+    font-size: 0.875rem;
+    line-height: 1.35;
+  }
+
+  .project-url {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 900px) and (max-height: 780px) {
+  :root {
+    --gap: 7px;
+  }
+
+  .page {
+    gap: 14px;
+    padding-top: 16px;
+  }
+
+  .name {
+    font-size: min(20vw, 9rem);
+  }
+
+  .aka,
+  .traits {
+    margin-top: 8px;
+  }
+
+  .socials {
+    margin-top: 12px;
+  }
+
+  .node.featured {
+    --inset: 10px;
+  }
+
+  .kiln {
+    gap: 6px;
+  }
+}
+
 /* ---------- 404 ---------- */
 
 .missing {

@@ -8,6 +8,7 @@ export const destinations = {
   '/modrinth': 'https://modrinth.com/user/QarthO',
   '/marco': 'https://getbacktobiz.com',
   '/kiln': 'https://kiln.site',
+  '/riftline': 'https://riftline.gg',
   '/kiln-source': 'https://github.com/kiln-site/kiln',
   '/projects': `${githubProfile}?tab=repositories`,
 } as const
